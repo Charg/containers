@@ -7,7 +7,7 @@ workflows:
         - 'actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'cachix/install-nix-action@3dc140bfc76c49fbd4dd958429132e3746bcb086'
-        - 'crazy-max/ghaction-github-runtime@04d248b84655b509d8c44dc1d6f990c879747487'
+        - 'crazy-max/ghaction-github-runtime@878d8b7a6623bf7103d29f99dc61bf060c1253a5'
     '.github/workflows/flake-lock-diff.yaml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'cachix/install-nix-action@3dc140bfc76c49fbd4dd958429132e3746bcb086'
@@ -15,7 +15,7 @@ workflows:
         - 'actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8'
         - 'actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
-        - 'crazy-max/ghaction-github-runtime@04d248b84655b509d8c44dc1d6f990c879747487'
+        - 'crazy-max/ghaction-github-runtime@878d8b7a6623bf7103d29f99dc61bf060c1253a5'
         - 'determinatesystems/nix-installer-action@3138316df39ed29be04236d7ffc686fa525866aa'
     '.github/workflows/repro.yaml':
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
@@ -48,9 +48,9 @@ dependencies:
         commit: 'sha1-3dc140bfc76c49fbd4dd958429132e3746bcb086'
         owner_id: 36824654
         repo_id: 212301524
-    'crazy-max/ghaction-github-runtime@04d248b84655b509d8c44dc1d6f990c879747487':
-        ref: 'v4.0.0'
-        commit: 'sha1-04d248b84655b509d8c44dc1d6f990c879747487'
+    'crazy-max/ghaction-github-runtime@878d8b7a6623bf7103d29f99dc61bf060c1253a5':
+        ref: 'v4.1.0'
+        commit: 'sha1-878d8b7a6623bf7103d29f99dc61bf060c1253a5'
         owner_id: 1951866
         repo_id: 330203279
     'determinatesystems/nix-installer-action@3138316df39ed29be04236d7ffc686fa525866aa':
