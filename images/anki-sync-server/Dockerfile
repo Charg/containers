@@ -9,8 +9,8 @@
 # together with the commit the release tag points at. The source is fetched by that commit, not
 # by the tag, because upstream can move a tag; the build fails if the tag no longer matches.
 # renovate: datasource=github-releases depName=ankitects/anki
-ARG ANKI_VERSION=26.09.5
-ARG ANKI_COMMIT=c2d0ab093763cc00321732deca7725adb645b832
+ARG ANKI_VERSION=26.11
+ARG ANKI_COMMIT=3bd448040c3dd432134fa2e0284dd9a703b0b726
 
 # Builder runs natively on the build host and cross-compiles for the target platform; compiling
 # Anki under QEMU emulation takes over an hour. Keep the Rust release in step with the
