@@ -28,7 +28,7 @@ ARG VAULTWARDEN_COMMIT=6ed6921cc2b0e03b4d74189574d2a5e71c512e97
 # set of static files that upstream publishes and pins per release in docker/DockerSettings.yaml.
 # The build fails unless this is the digest the Vaultwarden release pins, so Renovate's web-vault
 # bumps only merge together with the server release that adopts them (they share a group).
-ARG WEB_VAULT_IMAGE=docker.io/vaultwarden/web-vault:v2026.10.1@sha256:7baaa7d5349742548b6c44e557c1512157b22010cdf314ccc399ffdcacb5eb52
+ARG WEB_VAULT_IMAGE=docker.io/vaultwarden/web-vault:v2026.12.5@sha256:32ccd3b1364018a3c0279cf43910ff67d6d3a3921f5aa9d2d044f262739cc9b1
 
 # amd64 only upstream, and the files are the same for every platform.
 # hadolint ignore=DL3029
