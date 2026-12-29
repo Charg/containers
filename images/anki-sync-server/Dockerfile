@@ -15,7 +15,7 @@ ARG ANKI_COMMIT=3bd448040c3dd432134fa2e0284dd9a703b0b726
 # Builder runs natively on the build host and cross-compiles for the target platform; compiling
 # Anki under QEMU emulation takes over an hour. Keep the Rust release in step with the
 # rust-toolchain.toml of the Anki tag being built.
-FROM --platform=$BUILDPLATFORM rust:1.99.1-trixie@sha256:8a4e90c7946b74626488b1446f712c0fe0ed1a596cbd3d871684bc9c5433ae07 AS builder
+FROM --platform=$BUILDPLATFORM rust:1.100.1-trixie@sha256:d8efef4176c256ac3b3a94cb964ce570e37906df5a818b4e8a0993a886b5932f AS builder
 
 ARG ANKI_VERSION
 ARG ANKI_COMMIT
